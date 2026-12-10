@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulation and Controller Design for a DC Motor | Mostafa Aghaei</title>
+<meta name="description" content="Mathematical model of a PMDC motor implemented in Simulink and speed-controlled with an optimised PID controller; speed, current, torque and angular displacement analysed.">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">Control and statistics</p>
+<h1>Simulation and Controller Design for a DC Motor</h1>
+<dl class="meta"><dt>Course</dt><dd>Fundamentals of Electrical Engineering 2, Sharif University of Technology</dd><dt>Term</dt><dd>Spring 2026</dd><dt>Instructor</dt><dd>Soheil Vafaei</dd><dt>Team</dt><dd>Mostafa Aghaei, Mohammad Mahdi Zeynali, Mohammad Amin Abedini</dd></dl>
+<h2>Summary</h2>
+<p>A permanent-magnet DC (PMDC) motor was modelled from its electrical and mechanical equations, built as a closed speed-control loop in MATLAB Simulink and controlled with a PID controller tuned with the PID Tuner app (transfer-function based). Speed, armature current, electromagnetic torque and angular displacement were analysed for a 6 V armature-voltage step with a 0.01 N.m load-torque step.</p>
+<h2>Highlights</h2><ul><li>Block-diagram model with back-EMF feedback; Laplace-domain equations of the armature circuit and mechanical part.</li><li>Speed settles at about 425 rad/s (= V_a/K_v) in about 0.2 s without sustained oscillation.</li><li>Start-up current peak about 1.9 A, settling near 0.9 A; steady torque about 0.0126 N.m (peak about 0.027 N.m).</li></ul>
+<p class="tools"><strong>Tools:</strong> MATLAB, Simulink, PID tuning, LaTeX</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_ElectricalEngineering2_DCMotorControl.pdf">Report (PDF)</a> <span class="muted">10 pages &middot; 368 kB &middot; <a href="Aghaei_ElectricalEngineering2_DCMotorControl.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/simulink-model.png"><img src="figures/simulink-model.png" alt="Simulink block diagram of the permanent-magnet DC motor with PID speed control." width="1411" height="415" loading="lazy"></a><figcaption>Simulink block diagram of the permanent-magnet DC motor with PID speed control.</figcaption></figure>
+<figure><a href="figures/speed-response.png"><img src="figures/speed-response.png" alt="Time response of the motor angular speed with the PID controller." width="1400" height="680" loading="lazy"></a><figcaption>Time response of the motor angular speed with the PID controller.</figcaption></figure>
+<figure><a href="figures/current-response.png"><img src="figures/current-response.png" alt="Time response of the armature current with the PID controller." width="1400" height="680" loading="lazy"></a><figcaption>Time response of the armature current with the PID controller.</figcaption></figure>
+<figure><a href="figures/torque-response.png"><img src="figures/torque-response.png" alt="Time response of the electromagnetic torque with the PID controller." width="1400" height="680" loading="lazy"></a><figcaption>Time response of the electromagnetic torque with the PID controller.</figcaption></figure>
+</div>
+<h2>Models, code and drawings</h2><table class="filetable"><thead><tr><th>Path</th><th>Description</th><th>Size</th></tr></thead><tbody>
+<tr><td><a href="models/DC_motor_control.slx">models/DC_motor_control.slx</a></td><td>Simulink model of the DC motor and its PID controller (open in MATLAB/Simulink).</td><td class="nowrap">33 kB</td></tr>
+</tbody></table>
+<nav class="pager"><a href="../cad-reverse-engineering-milling-cutter/index.html">&larr; Reverse Engineering of an Indexable Face-Milling Cutter Body</a><a class="next" href="../statistics-kalman-filter/index.html">Joint Densities, Transformations of Random Variables and Kalman Filtering &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
