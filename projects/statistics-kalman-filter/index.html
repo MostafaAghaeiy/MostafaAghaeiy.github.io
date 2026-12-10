@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joint Densities, Transformations of Random Variables and Kalman Filtering | Mostafa Aghaei</title>
+<meta name="description" content="Analytical and numerical study of a diamond-supported joint density, densities of sums of random variables, two theory questions on Gaussian/uniform variables, and a Kalman filter under Gaussian, uniform and Laplace measurement noise.">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">Control and statistics</p>
+<h1>Joint Densities, Transformations of Random Variables and Kalman Filtering</h1>
+<dl class="meta"><dt>Course</dt><dd>Probability and Statistics, Sharif University of Technology</dd><dt>Term</dt><dd>Fall 2024</dd><dt>Author</dt><dd>Mostafa Aghaei</dd></dl>
+<h2>Summary</h2>
+<p>Mini-project: normalization, marginal, mean and covariance of a joint density on a diamond (a = 3/2, uncorrelated but dependent); densities of U = X + Y and Z = X + Y + V; two theory questions (Gaussian linear transformations, sums of dependent uniforms); Kalman-filter simulation with Gaussian, uniform and Laplace measurement noise.</p>
+<h2>Highlights</h2><ul><li>p_X(x) = 1.5(1 - |x|)^2; E[X] = 0, Cov(X, Y) = 0, X and Y dependent.</li><li>p_U triangular on [-1, 2] (max 2/3); p_Z piecewise linear/quadratic on [-1, 3] (max 5/9).</li><li>U = X + Y and V = X - Y are independent iff Var X = Var Y.</li><li>Kalman filter roughly halves the position error (RMS 0.99 -&gt; 0.53 for Gaussian noise, 0.80 -&gt; 0.39 for Laplace noise).</li></ul>
+<p class="tools"><strong>Tools:</strong> Python (SciPy), MATLAB, LaTeX</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_ProbabilityStatistics_MiniProject.pdf">Report (PDF)</a> <span class="muted">16 pages &middot; 520 kB &middot; <a href="Aghaei_ProbabilityStatistics_MiniProject.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/joint-density-support.png"><img src="figures/joint-density-support.png" alt="Joint density on its diamond-shaped support." width="600" height="600" loading="lazy"></a><figcaption>Joint density on its diamond-shaped support.</figcaption></figure>
+<figure><a href="figures/marginal-pdf-x.png"><img src="figures/marginal-pdf-x.png" alt="Marginal density of X." width="600" height="400" loading="lazy"></a><figcaption>Marginal density of X.</figcaption></figure>
+<figure><a href="figures/pdf-z.png"><img src="figures/pdf-z.png" alt="Analytical density of Z = X + Y + V." width="1000" height="600" loading="lazy"></a><figcaption>Analytical density of Z = X + Y + V.</figcaption></figure>
+<figure><a href="figures/kalman-laplace-noise.png"><img src="figures/kalman-laplace-noise.png" alt="Kalman filter with Laplace-distributed measurement noise: true state, measurements and estimate." width="1050" height="690" loading="lazy"></a><figcaption>Kalman filter with Laplace-distributed measurement noise: true state, measurements and estimate.</figcaption></figure>
+</div>
+<h2>Models, code and drawings</h2><table class="filetable"><thead><tr><th>Path</th><th>Description</th><th>Size</th></tr></thead><tbody>
+<tr><td><code>code/</code></td><td>Python scripts: joint-density questions (Q1.py, Q2.py), the figures (joint_pdf_figures.py), the Kalman filter (kalman_filter.py) and a Monte-Carlo comparison (kalman_montecarlo.py); run with Python 3, NumPy and Matplotlib. (5 files)</td><td class="nowrap">11 kB</td></tr>
+</tbody></table>
+<p class="muted">Folders can be browsed in the <a href="https://github.com/MostafaAghaeiy/MostafaAghaeiy.github.io/tree/main/projects/statistics-kalman-filter">GitHub repository</a>.</p>
+<nav class="pager"><a href="../control-dc-motor-pid/index.html">&larr; Simulation and Controller Design for a DC Motor</a><a class="next" href="../internship-internal-combustion-engines/index.html">A Comprehensive Report on Internal Combustion Engines &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
