@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reverse Engineering of an Indexable Face-Milling Cutter Body | Mostafa Aghaei</title>
+<meta name="description" content="Parametric surface and solid CAD model of a six-pocket face-milling cutter body reconstructed from a triangle-mesh scan as a design-intent model (one modelled sector, five pattern copies). 3D comparison with the scan (inserts and clamping hardware excluded): modelled surface RMS 0.29 mm, 92.6% within ±0.5 mm; hub RMS 0.19 mm.">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">CAD and manufacturing</p>
+<h1>Reverse Engineering of an Indexable Face-Milling Cutter Body</h1>
+<dl class="meta"><dt>Course</dt><dd>Reverse Engineering, Sharif University of Technology</dd><dt>Term</dt><dd>Term 8 (2026)</dd><dt>Instructor</dt><dd>Prof. Hamid Haghshenas Gorgani</dd><dt>Author</dt><dd>Mostafa Aghaei</dd></dl>
+<h2>Summary</h2>
+<p>Reconstruction of a parametric surface and solid CAD model of an indexable face-milling cutter body from a course-provided scan (172,958 vertices, 345,912 triangles) using Geomagic for SOLIDWORKS and SolidWorks surface tools.</p>
+<h2>Highlights</h2><ul><li>Hybrid mesh-to-surface-to-solid workflow, 344 itemised features (86 3D sketches, 71 reference planes, 66 trims, 32 fillets).</li><li>Six insert pockets produced with a circular pattern; final solid volume 136,961 mm³, surface area 23,403 mm².</li><li>Design-intent model with ideal primitives (circles, cylinders, perpendicular axes, planes) and a circular pattern: one blade sector modelled from the point cloud, five pattern copies.</li><li>3D comparison against the scan (exact point-to-surface distance after rigid best-fit, 172,958 scan vertices); inserts and clamping hardware are not part of the cutter body and are excluded (six pocket-edge features, 20.2 % of vertices). Modelled surface: RMS 0.29 mm, median 0.12 mm, 67.5 % within ±0.2 mm, 92.6 % within ±0.5 mm; central hub: RMS 0.19 mm, 73.1 % within ±0.2 mm, 98.3 % within ±0.5 mm.</li></ul>
+<p class="tools"><strong>Tools:</strong> Geomagic for SOLIDWORKS, SolidWorks</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_ReverseEngineering_FaceMillingCutter.pdf">Report (PDF)</a> <span class="muted">12 pages &middot; 2.5 MB &middot; <a href="Aghaei_ReverseEngineering_FaceMillingCutter.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/cad-model-isometric.png"><img src="figures/cad-model-isometric.png" alt="Final model, isometric view: six insert pockets with screw holes, central bore and rear flange." width="790" height="580" loading="lazy"></a><figcaption>Final model, isometric view: six insert pockets with screw holes, central bore and rear flange.</figcaption></figure>
+<figure><a href="figures/cad-model-side.png"><img src="figures/cad-model-side.png" alt="Final model, side view: cylindrical rear flange and the pocket region of the body." width="790" height="580" loading="lazy"></a><figcaption>Final model, side view: cylindrical rear flange and the pocket region of the body.</figcaption></figure>
+<figure><a href="figures/scan-point-cloud.png"><img src="figures/scan-point-cloud.png" alt="Point rendering of the scan seen along the cutter axis: six insert pockets with clamp screws, the central bore with counterbore and the drive slot." width="787" height="758" loading="lazy"></a><figcaption>Point rendering of the scan seen along the cutter axis: six insert pockets with clamp screws, the central bore with counterbore and the drive slot.</figcaption></figure>
+<figure><a href="figures/deviation-map.png"><img src="figures/deviation-map.png" alt="Scan vertices coloured by signed deviation from the CAD surface (±0.5 mm; grey: out of range; black: excluded insert and clamping hardware), seen along the cutter axis (left) and obliquely (right)." width="1703" height="1094" loading="lazy"></a><figcaption>Scan vertices coloured by signed deviation from the CAD surface (±0.5 mm; grey: out of range; black: excluded insert and clamping hardware), seen along the cutter axis (left) and obliquely (right).</figcaption></figure>
+<figure><a href="figures/deviation-histogram.png"><img src="figures/deviation-histogram.png" alt="Modelled surface: histogram of the signed deviation (left) and cumulative distribution of the unsigned deviation for the modelled surface and the hub (right)." width="2000" height="720" loading="lazy"></a><figcaption>Modelled surface: histogram of the signed deviation (left) and cumulative distribution of the unsigned deviation for the modelled surface and the hub (right).</figcaption></figure>
+</div>
+<h2>Models, code and drawings</h2><table class="filetable"><thead><tr><th>Path</th><th>Description</th><th>Size</th></tr></thead><tbody>
+<tr><td><a href="models/Face_milling_cutter_body.SLDPRT">models/Face_milling_cutter_body.SLDPRT</a></td><td>SolidWorks part model of the cutter body (solid and construction surfaces).</td><td class="nowrap">20.1 MB</td></tr>
+<tr><td><a href="models/Face_milling_cutter_body.STL">models/Face_milling_cutter_body.STL</a></td><td>STL export of the final solid (GitHub shows it in a 3D viewer).</td><td class="nowrap">4.3 MB</td></tr>
+<tr><td><a href="code/deviation_check.py">code/deviation_check.py</a></td><td>Python script for the 3D comparison of the scan with the CAD solid (distance statistics, deviation map and histogram).</td><td class="nowrap">14 kB</td></tr>
+</tbody></table>
+<nav class="pager"><a href="../cad-injection-mold-plug-adapter/index.html">&larr; Injection Mold for a Two-Prong Plug Adapter</a><a class="next" href="../control-dc-motor-pid/index.html">Simulation and Controller Design for a DC Motor &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
