@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finite Element Modelling of the Deformation of a Composite Beam Reinforced with Fibres Carrying Magneto-Elastic Particles | Mostafa Aghaei</title>
+<meta name="description" content="3D nonlinear FE study (COMSOL) of a soft beam reinforced with NdFeB-carrying fibres in a uniform field: the field acts as a dead tip force F cos(beta) plus a distributed twisting torque F sin(beta), so the fibre angle selects bending, twisting or both; verified against beam theory, validated against Zhao et al.&#x27;s experiments, and condensed into a dimensionless design chart; the homogenisation is tested against an explicit-fibre model.">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">Research</p>
+<h1>Finite Element Modelling of the Deformation of a Composite Beam Reinforced with Fibres Carrying Magneto-Elastic Particles</h1>
+<p class="subtitle">Controlling Bending and Twisting with the Angle of Hard-Magnetic Fibres for Soft Actuators</p>
+<dl class="meta"><dt>Type</dt><dd>B.Sc. thesis</dd><dt>Department</dt><dd>Mechanical Engineering, Sharif University of Technology</dd><dt>Supervisor</dt><dd>Prof. Reza Naghdabadi</dd><dt>Defense</dt><dd>February 2027</dd><dt>Author</dt><dd>Mostafa Aghaei</dd></dl>
+<h2>Summary</h2>
+<p>Hard-magnetic soft materials (a rubbery matrix filled with permanently magnetised NdFeB particles) deform quickly and strongly in fields of a few tens of millitesla. In direct ink writing the particles of each filament are magnetised along the printing direction, so the filament angle is a fabrication parameter. This thesis models, with three-dimensional nonlinear finite elements in COMSOL, a soft beam reinforced with NdFeB-carrying fibres in a uniform field, and shows how the fibre angle selects the motion.</p>
+<h2>Highlights</h2><ul><li>In a uniform field the magnetic loading is exactly a dead tip force F cos(beta) plus a distributed twisting torque F sin(beta).</li><li>Fibre angle selects the motion: at 20 mT, beta = 0 gives pure bending (77.7 deg) and beta = 90 deg pure twisting (71.9 deg); at large deflection bending and twisting couple, and fixed-axis (projected) angles underestimate the twist by up to 11.5 deg.</li><li>Verified against beam theory (with effective stiffnesses) and validated against published bending experiments (tip-angle RMS error 4.1 deg).</li><li>Clamped-clamped beams with axial fibres stay at rest, but with angled fibres they twist; a dimensionless design chart gives the fibre angle and field for a target bending/twist combination.</li><li>An explicit-fibre model tests the homogenisation (one fibre layout): with a calibrated stiffness the homogenised model is within 1.51 % (cantilever) and 4.03 % (clamped-clamped twist); the rule of mixtures errs by up to 12.75 % in twist.</li></ul>
+<p class="tools"><strong>Tools:</strong> COMSOL Multiphysics (3D nonlinear FE), Python, LaTeX</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_BScThesis_MagnetoelasticBeam.pdf">Full thesis (PDF)</a> <span class="muted">105 pages &middot; 5.0 MB &middot; <a href="Aghaei_BScThesis_MagnetoelasticBeam.pdf" download>download</a></span></li>
+<li><a class="btn" href="Aghaei_BScThesis_ExtendedAbstract.pdf">Extended abstract (PDF)</a> <span class="muted">4 pages &middot; 175 kB &middot; <a href="Aghaei_BScThesis_ExtendedAbstract.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/design-chart.png"><img src="figures/design-chart.png" alt="Design chart: contour lines of tip-axis elevation (blue) and tip intrinsic twist (orange) in the plane of fibre angle and dimensionless load. Top: no fibre stiffness; bottom: stiff fibres." width="1018" height="974" loading="lazy"></a><figcaption>Design chart: contour lines of tip-axis elevation (blue) and tip intrinsic twist (orange) in the plane of fibre angle and dimensionless load. Top: no fibre stiffness; bottom: stiff fibres.</figcaption></figure>
+<figure><a href="figures/mode-map.png"><img src="figures/mode-map.png" alt="Mode map: tip-axis elevation (solid) and intrinsic twist (dashed) versus fibre angle at 5, 10 and 20 mT. Left: no fibre stiffness; right: stiff fibres." width="896" height="432" loading="lazy"></a><figcaption>Mode map: tip-axis elevation (solid) and intrinsic twist (dashed) versus fibre angle at 5, 10 and 20 mT. Left: no fibre stiffness; right: stiff fibres.</figcaption></figure>
+<figure><a href="figures/cantilever-beta45.png"><img src="figures/cantilever-beta45.png" alt="Cantilever beam with fibre angle β = 45° (colour: total displacement in mm)." width="1600" height="862" loading="lazy"></a><figcaption>Cantilever beam with fibre angle β = 45° (colour: total displacement in mm).</figcaption></figure>
+<figure><a href="figures/cantilever-harmonic-20mt.png"><img src="figures/cantilever-harmonic-20mt.png" alt="Cantilever beam with harmonically patterned magnetisation at 20 mT (colour: total displacement in mm)." width="1600" height="907" loading="lazy"></a><figcaption>Cantilever beam with harmonically patterned magnetisation at 20 mT (colour: total displacement in mm).</figcaption></figure>
+</div>
+<nav class="pager"><a class="next" href="../fem-bulletin-board-stand/index.html">Static Stress and Resonance Analysis of a University Bulletin-Board Stand &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
