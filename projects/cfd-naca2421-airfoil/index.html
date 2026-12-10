@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aerodynamic Analysis of the NACA 2421 Airfoil | Mostafa Aghaei</title>
+<meta name="description" content="CFD study of a NACA 2421 airfoil in ANSYS Fluent: mesh-independence on three meshes, validation against published lift and drag data, low-Re (indicative) versus turbulent flow, and the effect of angle of attack (12 and 4 degrees).">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">Simulation and analysis</p>
+<h1>Aerodynamic Analysis of the NACA 2421 Airfoil</h1>
+<dl class="meta"><dt>Course</dt><dd>Fluid Mechanics II, Sharif University of Technology</dd><dt>Term</dt><dd>Spring 2025</dd><dt>Author</dt><dd>Mostafa Aghaei</dd></dl>
+<h2>Summary</h2>
+<p>CFD simulation of the flow around a NACA 2421 airfoil in ANSYS Fluent. Three structured meshes (32,072 / 140,620 / 262,006 elements) were compared at 12 degrees angle of attack and turbulent Re = 2.9e6; the medium mesh was selected and checked against published lift and drag data. The study then compares a low-Re case (Re = 1e4, k-omega, indicative) with the turbulent case and the flow fields (static and dynamic pressure, velocity, vorticity, streamlines, pressure coefficient) at 12 and 4 degrees.</p>
+<h2>Highlights</h2><ul><li>Mesh independence: medium vs fine mesh differ by 0.15 % in C_l and 0.37 % in C_d.</li><li>Medium mesh at 12 degrees: C_l = 1.2647, C_d = 0.0268 (5.4 % / 11.7 % from the reference chart).</li><li>4 degrees: C_l = 0.6031, C_d = 0.0136; attached flow and a milder pressure gradient.</li></ul>
+<p class="tools"><strong>Tools:</strong> ANSYS Fluent (ANSYS meshing), LaTeX</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_FluidMechanics2_NACA2421_CFD.pdf">Report (PDF)</a> <span class="muted">20 pages &middot; 5.9 MB &middot; <a href="Aghaei_FluidMechanics2_NACA2421_CFD.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/medium-mesh.png"><img src="figures/medium-mesh.png" alt="Medium structured mesh (140,620 elements)." width="947" height="712" loading="lazy"></a><figcaption>Medium structured mesh (140,620 elements).</figcaption></figure>
+<figure><a href="figures/velocity-12deg.png"><img src="figures/velocity-12deg.png" alt="Velocity-magnitude contour at 12° angle of attack." width="996" height="498" loading="lazy"></a><figcaption>Velocity-magnitude contour at 12° angle of attack.</figcaption></figure>
+<figure><a href="figures/static-pressure-12deg.png"><img src="figures/static-pressure-12deg.png" alt="Static-pressure contour at 12° angle of attack." width="1113" height="507" loading="lazy"></a><figcaption>Static-pressure contour at 12° angle of attack.</figcaption></figure>
+<figure><a href="figures/cp-12deg.png"><img src="figures/cp-12deg.png" alt="Pressure coefficient along the airfoil at 12° angle of attack." width="1235" height="583" loading="lazy"></a><figcaption>Pressure coefficient along the airfoil at 12° angle of attack.</figcaption></figure>
+<figure><a href="figures/velocity-4deg.png"><img src="figures/velocity-4deg.png" alt="Velocity-magnitude contour at 4° angle of attack." width="1050" height="532" loading="lazy"></a><figcaption>Velocity-magnitude contour at 4° angle of attack.</figcaption></figure>
+</div>
+<nav class="pager"><a href="../cfd-stenosed-artery/index.html">&larr; CFD Analysis of Blood Flow Through a Stenosed Artery</a><a class="next" href="../solid-mechanics-thick-walled-sphere/index.html">Effect of Wall Thickness on the Stress Distribution and Deformation of a Thick-Walled Sphere under Internal Pressure &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
