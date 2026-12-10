@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Static Stress and Resonance Analysis of a University Bulletin-Board Stand | Mostafa Aghaei</title>
+<meta name="description" content="Abaqus shell model of a bulletin-board stand under wind loads of 5-28 m/s: static stress, modal analysis, steady-state dynamic resonance check against vortex shedding, and column-thickness study.">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">Simulation and analysis</p>
+<h1>Static Stress and Resonance Analysis of a University Bulletin-Board Stand</h1>
+<dl class="meta"><dt>Course</dt><dd>Finite Element Method, Sharif University of Technology</dd><dt>Term</dt><dd>Winter 2026</dd><dt>Instructor</dt><dd>Prof. Reza Naghdabadi</dd><dt>Author</dt><dd>Mostafa Aghaei</dd></dl>
+<h2>Summary</h2>
+<p>Abaqus model of a bulletin-board stand (3 mm panel, 6 mm columns, S4R shell elements, Tie-constrained welds, fixed base) under wind loads of 5, 12, 20 and 28 m/s. For each speed the static von Mises stress and displacement, and a steady-state dynamic response around the vortex-shedding frequency (12.5-70 Hz), were computed after a modal analysis. A column-thickness study (3-6 mm) is included.</p>
+<h2>Highlights</h2><ul><li>Static maximum stress 1.97 / 11.4 / 30.9 / 54.7 MPa at 5 / 12 / 20 / 28 m/s; maximum displacement 25.0 mm at 28 m/s.</li><li>Dynamic responses at the excitation frequencies are smaller than the static ones; no resonance peak in the sweeps of Cases 2-4; Case 1 (5 m/s) is the closest to resonance (sweep maximum at 11.6 Hz vs 12.5 Hz excitation).</li><li>Column thickness 3 -&gt; 5 mm lowers the maximum stress from 79.2 to 54.2 MPa; 6 mm gives 54.7 MPa.</li></ul>
+<p class="tools"><strong>Tools:</strong> Abaqus, LaTeX</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_FiniteElement_BoardStand.pdf">Report (PDF)</a> <span class="muted">16 pages &middot; 5.1 MB &middot; <a href="Aghaei_FiniteElement_BoardStand.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/bulletin-board-stand.jpg"><img src="figures/bulletin-board-stand.jpg" alt="The bulletin board whose support stand is analysed." width="960" height="834" loading="lazy"></a><figcaption>The bulletin board whose support stand is analysed.</figcaption></figure>
+<figure><a href="figures/static-stress-28ms.png"><img src="figures/static-stress-28ms.png" alt="Static von Mises stress contour for the 28 m/s wind load (maximum 54.7 MPa)." width="637" height="623" loading="lazy"></a><figcaption>Static von Mises stress contour for the 28 m/s wind load (maximum 54.7 MPa).</figcaption></figure>
+<figure><a href="figures/static-displacement-28ms.png"><img src="figures/static-displacement-28ms.png" alt="Static displacement magnitude for the 28 m/s wind load (maximum 25.0 mm)." width="643" height="623" loading="lazy"></a><figcaption>Static displacement magnitude for the 28 m/s wind load (maximum 25.0 mm).</figcaption></figure>
+<figure><a href="figures/stress-3mm-columns.png"><img src="figures/stress-3mm-columns.png" alt="Von Mises stress with 3 mm columns (maximum 79.2 MPa)." width="647" height="552" loading="lazy"></a><figcaption>Von Mises stress with 3 mm columns (maximum 79.2 MPa).</figcaption></figure>
+</div>
+<h2>Models, code and drawings</h2><table class="filetable"><thead><tr><th>Path</th><th>Description</th><th>Size</th></tr></thead><tbody>
+<tr><td><a href="models/Board_stand.SLDPRT">models/Board_stand.SLDPRT</a></td><td>SolidWorks part model of the bulletin-board stand.</td><td class="nowrap">86 kB</td></tr>
+<tr><td><code>models/abaqus_inputs/</code></td><td>Abaqus input decks: case1–case4 (wind loads of 5, 12, 20 and 28 m/s) and opt1–opt3 (variants for the column-thickness study). (7 files)</td><td class="nowrap">2.3 MB</td></tr>
+</tbody></table>
+<p class="muted">Folders can be browsed in the <a href="https://github.com/MostafaAghaeiy/MostafaAghaeiy.github.io/tree/main/projects/fem-bulletin-board-stand">GitHub repository</a>.</p>
+<nav class="pager"><a href="../thesis-magnetoelastic-composite-beam/index.html">&larr; Finite Element Modelling of the Deformation of a Composite Beam Reinforced with Fibres Carrying Magneto-Elastic Particles</a><a class="next" href="../cfd-stenosed-artery/index.html">CFD Analysis of Blood Flow Through a Stenosed Artery &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
