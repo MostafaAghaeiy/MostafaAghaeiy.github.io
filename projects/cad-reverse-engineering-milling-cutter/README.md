@@ -24,7 +24,7 @@ Reconstruction of a parametric surface and solid CAD model of an indexable face-
 | Path | Description |
 |---|---|
 | [`Aghaei_ReverseEngineering_FaceMillingCutter.pdf`](Aghaei_ReverseEngineering_FaceMillingCutter.pdf) | Report, 12 pages (2.5 MB) |
-| `figures/` | Key figures of the report (5 images) |
+| `figures/` | Key figures of the report (9 images) |
 | [`models/Face_milling_cutter_body.SLDPRT`](models/Face_milling_cutter_body.SLDPRT) | SolidWorks part model of the cutter body (solid and construction surfaces). (20.1 MB) |
 | [`models/Face_milling_cutter_body.STL`](models/Face_milling_cutter_body.STL) | STL export of the final solid (GitHub shows it in a 3D viewer). (4.3 MB) |
 | [`code/deviation_check.py`](code/deviation_check.py) | Python script for the 3D comparison of the scan with the CAD solid (distance statistics, deviation map and histogram). (14 kB) |

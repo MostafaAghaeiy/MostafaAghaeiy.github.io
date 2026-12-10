@@ -22,6 +22,6 @@ Design of a V-belt drive (C section, 9 in / 16.875 in pulleys, 1500 to 800 rpm) 
 | Path | Description |
 |---|---|
 | [`Aghaei_MachineDesign2_BeltChainDrive.pdf`](Aghaei_MachineDesign2_BeltChainDrive.pdf) | Report, 17 pages (1.9 MB) |
-| `figures/` | Key figures of the report (3 images) |
+| `figures/` | Key figures of the report (4 images) |
 
 Part of the [engineering portfolio](../../README.md) of Mostafa Aghaei.

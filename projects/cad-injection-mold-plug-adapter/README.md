@@ -23,7 +23,7 @@ Design of a six-cavity, two-plate, cold-runner injection mold for a two-prong (u
 | Path | Description |
 |---|---|
 | [`Aghaei_MoldDesign_PlugAdapterMold.pdf`](Aghaei_MoldDesign_PlugAdapterMold.pdf) | Report, 10 pages (2.0 MB) |
-| `figures/` | Key figures of the report (6 images) |
+| `figures/` | Key figures of the report (9 images) |
 | [`models/Mold_assembly_SolidWorks.zip`](models/Mold_assembly_SolidWorks.zip) | SolidWorks assembly of the six-cavity mold (P12_final.SLDASM) with its 14 part files; unzip and open the assembly with the files kept together in one folder. (15 files) (3.7 MB) |
 
 Part of the [engineering portfolio](../../README.md) of Mostafa Aghaei.

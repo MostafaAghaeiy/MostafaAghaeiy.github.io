@@ -23,6 +23,6 @@ Design of the connections of a 1-tonne pillar jib crane (column 4 m, arm 3 m, 18
 | Path | Description |
 |---|---|
 | [`Aghaei_MachineDesign1_BoltedWeldedJoints.pdf`](Aghaei_MachineDesign1_BoltedWeldedJoints.pdf) | Report, 21 pages (1.1 MB) |
-| `figures/` | Key figures of the report (2 images) |
+| `figures/` | Key figures of the report (3 images) |
 
 Part of the [engineering portfolio](../../README.md) of Mostafa Aghaei.

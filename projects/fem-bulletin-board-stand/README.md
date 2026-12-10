@@ -23,7 +23,7 @@ Abaqus model of a bulletin-board stand (3 mm panel, 6 mm columns, S4R shell elem
 | Path | Description |
 |---|---|
 | [`Aghaei_FiniteElement_BoardStand.pdf`](Aghaei_FiniteElement_BoardStand.pdf) | Report, 16 pages (5.1 MB) |
-| `figures/` | Key figures of the report (4 images) |
+| `figures/` | Key figures of the report (5 images) |
 | [`models/Board_stand.SLDPRT`](models/Board_stand.SLDPRT) | SolidWorks part model of the bulletin-board stand. (86 kB) |
 | [`models/abaqus_inputs/`](models/abaqus_inputs/) | Abaqus input decks: case1–case4 (wind loads of 5, 12, 20 and 28 m/s) and opt1–opt3 (variants for the column-thickness study). (7 files) (2.3 MB) |
 
