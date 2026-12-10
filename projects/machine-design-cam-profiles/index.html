@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinematic Design and Comparison of Cam Profiles | Mostafa Aghaei</title>
+<meta name="description" content="Uniform, parabolic and harmonic cam profiles designed, computed, drawn and compared for a 22 mm lift cam at 3200 rpm.">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">Machine design</p>
+<h1>Kinematic Design and Comparison of Cam Profiles</h1>
+<dl class="meta"><dt>Course</dt><dd>Machine Dynamics, Sharif University of Technology</dd><dt>Term</dt><dd>Spring 2025</dd><dt>Instructor</dt><dd>Prof. Hassan Sayyaadi</dd><dt>Author</dt><dd>Mostafa Aghaei</dd></dl>
+<h2>Summary</h2>
+<p>Design of a disc cam (dwell 60° – rise 22 mm over 120° – dwell 60° – return 120°, 3200 rpm, 25 mm base circle) with three follower motion laws — uniform, parabolic and simple harmonic. The laws were formulated phase by phase, evaluated numerically, drawn by graphical construction (the uniform cam was also modelled in SolidWorks), and compared in terms of velocity, acceleration and acceleration jumps.</p>
+<h2>Highlights</h2><ul><li>Closed-form kinematics for all phases; peak follower velocity 3.52 / 7.04 / 5.53 m/s and peak acceleration — / 2253 / 2779 m/s² (uniform / parabolic / harmonic).</li><li>Shock analysis: velocity jumps (uniform) vs. acceleration jumps (parabolic: 3 per stroke, harmonic: 2).</li><li>Reproducible Python scripts (<code>code/</code>) for the kinematic diagrams and the graphical-construction radii.</li></ul>
+<p class="tools"><strong>Tools:</strong> MATLAB, Python (NumPy, Matplotlib), SolidWorks, LaTeX</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_MachineDynamics_CamProfiles.pdf">Report (PDF)</a> <span class="muted">18 pages &middot; 467 kB &middot; <a href="Aghaei_MachineDynamics_CamProfiles.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/profiles-overlay.png"><img src="figures/profiles-overlay.png" alt="The three cam profiles (uniform, parabolic, harmonic) on the 25 mm base circle." width="550" height="550" loading="lazy"></a><figcaption>The three cam profiles (uniform, parabolic, harmonic) on the 25 mm base circle.</figcaption></figure>
+<figure><a href="figures/follower-velocity.png"><img src="figures/follower-velocity.png" alt="Follower velocity of the three profiles versus cam angle." width="1024" height="544" loading="lazy"></a><figcaption>Follower velocity of the three profiles versus cam angle.</figcaption></figure>
+<figure><a href="figures/follower-acceleration.png"><img src="figures/follower-acceleration.png" alt="Follower acceleration of the three profiles versus cam angle." width="1024" height="544" loading="lazy"></a><figcaption>Follower acceleration of the three profiles versus cam angle.</figcaption></figure>
+<figure><a href="figures/construction-parabolic.png"><img src="figures/construction-parabolic.png" alt="Graphical construction of the parabolic-motion profile." width="616" height="616" loading="lazy"></a><figcaption>Graphical construction of the parabolic-motion profile.</figcaption></figure>
+<figure><a href="figures/uniform-cam-solidworks.png"><img src="figures/uniform-cam-solidworks.png" alt="Uniform-motion cam modelled in SolidWorks." width="766" height="739" loading="lazy"></a><figcaption>Uniform-motion cam modelled in SolidWorks.</figcaption></figure>
+</div>
+<h2>Models, code and drawings</h2><table class="filetable"><thead><tr><th>Path</th><th>Description</th><th>Size</th></tr></thead><tbody>
+<tr><td><code>code/</code></td><td>Python scripts: kinematic diagrams and peak values (cam_kinematics.py), graphical-construction figures (construction_figs.py) and construction radii (construction_radii.py). (3 files)</td><td class="nowrap">10 kB</td></tr>
+<tr><td><a href="code/cam_profiles.m">code/cam_profiles.m</a></td><td>MATLAB script for the follower kinematics.</td><td class="nowrap">6 kB</td></tr>
+<tr><td><a href="models/Uniform_cam.SLDPRT">models/Uniform_cam.SLDPRT</a></td><td>SolidWorks part model of the uniform-motion cam.</td><td class="nowrap">91 kB</td></tr>
+</tbody></table>
+<p class="muted">Folders can be browsed in the <a href="https://github.com/MostafaAghaeiy/MostafaAghaeiy.github.io/tree/main/projects/machine-design-cam-profiles">GitHub repository</a>.</p>
+<nav class="pager"><a href="../machine-design-worm-gear-reducer/index.html">&larr; Design of a Worm-Gear Reducer and Its Housing</a><a class="next" href="../cad-injection-mold-plug-adapter/index.html">Injection Mold for a Two-Prong Plug Adapter &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
