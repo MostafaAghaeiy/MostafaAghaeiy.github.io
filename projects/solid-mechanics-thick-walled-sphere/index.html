@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effect of Wall Thickness on the Stress Distribution and Deformation of a Thick-Walled Sphere under Internal Pressure | Mostafa Aghaei</title>
+<meta name="description" content="Closed-form stresses, strains and displacement of a thick-walled sphere under internal pressure, evaluated for six wall thicknesses and used to size a 5000 m^3 LPG Horton sphere against stress and displacement limits.">
+<meta name="author" content="Mostafa Aghaei">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../index.html">Mostafa Aghaei</a>
+<nav><a href="../../index.html#projects">Projects</a><a href="https://github.com/MostafaAghaeiy">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../index.html#projects">&larr; All projects</a></p>
+<p class="kicker">Simulation and analysis</p>
+<h1>Effect of Wall Thickness on the Stress Distribution and Deformation of a Thick-Walled Sphere under Internal Pressure</h1>
+<dl class="meta"><dt>Course</dt><dd>Strength of Materials, Sharif University of Technology</dd><dt>Term</dt><dd>June 2025</dd><dt>Instructor</dt><dd>Prof. Reza Naghdabadi</dd><dt>Author</dt><dd>Mostafa Aghaei</dd></dl>
+<h2>Summary</h2>
+<p>Closed-form solution for a thick-walled spherical shell under internal pressure, derived from equilibrium, strain--displacement relations and Hooke&#x27;s law with two pressure boundary conditions. The solution is validated against the boundary conditions and evaluated for a steel sphere (a = 0.5 m, P = 10 MPa, E = 210 GPa, nu = 0.3) with six wall thicknesses from 15 to 80 mm, and for a 5000 m^3 LPG Horton sphere at 1.7 MPa.</p>
+<h2>Highlights</h2><ul><li>The tangential stress governs and peaks at the inner surface: von Mises stress falls from 176.8 MPa (t = 15 mm) to 41.7 MPa (t = 80 mm).</li><li>Stress, strain and displacement plots across the wall for six thicknesses, plus von Mises contour plots.</li><li>Horton sphere: the 3.5 mm inner-displacement limit governs and gives a design wall of about 92 mm (tangential stress about 98 MPa, below the stress limit).</li></ul>
+<p class="tools"><strong>Tools:</strong> MATLAB, LaTeX</p>
+<h2>Report</h2><ul class="files">
+<li><a class="btn" href="Aghaei_StrengthOfMaterials_ThickSphere.pdf">Report (PDF)</a> <span class="muted">11 pages &middot; 842 kB &middot; <a href="Aghaei_StrengthOfMaterials_ThickSphere.pdf" download>download</a></span></li>
+</ul>
+<h2>Key figures</h2><div class="gallery">
+<figure><a href="figures/tangential-stress.png"><img src="figures/tangential-stress.png" alt="Tangential stress across the wall for the six wall thicknesses (15 to 80 mm)." width="639" height="525" loading="lazy"></a><figcaption>Tangential stress across the wall for the six wall thicknesses (15 to 80 mm).</figcaption></figure>
+<figure><a href="figures/radial-displacement.png"><img src="figures/radial-displacement.png" alt="Radial displacement across the wall for the six wall thicknesses." width="960" height="780" loading="lazy"></a><figcaption>Radial displacement across the wall for the six wall thicknesses.</figcaption></figure>
+<figure><a href="figures/von-mises-contours.png"><img src="figures/von-mises-contours.png" alt="Von Mises stress in the sphere cross-section for the six wall thicknesses." width="1115" height="765" loading="lazy"></a><figcaption>Von Mises stress in the sphere cross-section for the six wall thicknesses.</figcaption></figure>
+</div>
+<h2>Models, code and drawings</h2><table class="filetable"><thead><tr><th>Path</th><th>Description</th><th>Size</th></tr></thead><tbody>
+<tr><td><code>code/</code></td><td>Python scripts: closed-form stresses and wall-thickness design (thick_sphere_calcs.py) and the displacement plot (displacement_plot.py). (2 files)</td><td class="nowrap">3 kB</td></tr>
+<tr><td><code>code/</code></td><td>MATLAB scripts for the stress and strain fields and the von Mises contour plots. (2 files)</td><td class="nowrap">4 kB</td></tr>
+</tbody></table>
+<p class="muted">Folders can be browsed in the <a href="https://github.com/MostafaAghaeiy/MostafaAghaeiy.github.io/tree/main/projects/solid-mechanics-thick-walled-sphere">GitHub repository</a>.</p>
+<nav class="pager"><a href="../cfd-naca2421-airfoil/index.html">&larr; Aerodynamic Analysis of the NACA 2421 Airfoil</a><a class="next" href="../machine-design-bolted-welded-joints/index.html">Design of the Bolted and Welded Joints of a Pillar Jib Crane &rarr;</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap">&copy; 2026 Mostafa Aghaei &middot; B.Sc. Mechanical Engineering, Sharif University of Technology</div></footer>
+</body>
+</html>
