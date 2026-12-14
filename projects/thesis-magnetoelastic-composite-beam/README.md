@@ -26,8 +26,8 @@ Hard-magnetic soft materials (a rubbery matrix filled with permanently magnetise
 
 | Path | Description |
 |---|---|
-| [`Aghaei_BScThesis_MagnetoelasticBeam.pdf`](Aghaei_BScThesis_MagnetoelasticBeam.pdf) | Full thesis, 105 pages (5.0 MB) |
-| [`Aghaei_BScThesis_ExtendedAbstract.pdf`](Aghaei_BScThesis_ExtendedAbstract.pdf) | Extended abstract, 4 pages (175 kB) |
+| [`Aghaei_BScThesis_MagnetoelasticBeam.pdf`](Aghaei_BScThesis_MagnetoelasticBeam.pdf) | Full thesis, 105 pages (5.3 MB) |
+| [`Aghaei_BScThesis_ExtendedAbstract.pdf`](Aghaei_BScThesis_ExtendedAbstract.pdf) | Extended abstract, 4 pages (189 kB) |
 | `figures/` | Key figures of the report (4 images) |
 
 Part of the [engineering portfolio](../../README.md) of Mostafa Aghaei.
