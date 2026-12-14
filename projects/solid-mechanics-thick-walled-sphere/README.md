@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Strength of Materials, Sharif University of Technology |
-| **Term** | June 2025 |
+| **Term** | Spring 2025 |
 | **Instructor** | Prof. Reza Naghdabadi |
 | **Author** | Mostafa Aghaei |
 | **Tools** | MATLAB, LaTeX |

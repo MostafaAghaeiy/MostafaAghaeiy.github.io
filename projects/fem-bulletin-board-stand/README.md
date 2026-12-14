@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Finite Element Method, Sharif University of Technology |
-| **Term** | Winter 2026 |
+| **Term** | Fall 2025 |
 | **Instructor** | Prof. Reza Naghdabadi |
 | **Author** | Mostafa Aghaei |
 | **Tools** | Abaqus, LaTeX |

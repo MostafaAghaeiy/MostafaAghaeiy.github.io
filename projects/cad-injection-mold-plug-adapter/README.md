@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Injection Mold Design, Sharif University of Technology |
-| **Term** | Term 7 (2026) |
+| **Term** | Fall 2025 |
 | **Instructor** | Prof. Hamid Haghshenas Gorgani |
 | **Author** | Mostafa Aghaei |
 | **Tools** | SolidWorks |

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Reverse Engineering, Sharif University of Technology |
-| **Term** | Term 8 (2026) |
+| **Term** | Spring 2026 |
 | **Instructor** | Prof. Hamid Haghshenas Gorgani |
 | **Author** | Mostafa Aghaei |
 | **Tools** | Geomagic for SOLIDWORKS, SolidWorks |
